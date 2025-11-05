@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" id="Icons" viewBox="0 0 32 32" xml:space="preserve">
+<style type="text/css">
+	.st0{fill:none;stroke:#ffffff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st1{fill:none;stroke:#ffffff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:3;}
+	.st2{fill:none;stroke:#ffffff;stroke-width:2;stroke-linejoin:round;stroke-miterlimit:10;}
+	.st3{fill:none;}
+</style>
+<circle class="st0" cx="5.9" cy="7.4" r="3" fill="#ffffff"/>
+<circle class="st0" cx="5.9" cy="16.6" r="3" fill="#ffffff"/>
+<path class="st0" d="M13.3,12l5.3,5.3l0,0c-1.6,1.6-4.1,1.6-5.7,0" fill="#ffffff"/>
+<line class="st1" x1="18" y1="12" x2="19" y2="12" fill="#ffffff"/>
+<line class="st1" x1="23" y1="12" x2="24" y2="12" fill="#ffffff"/>
+<line class="st1" x1="18" y1="28" x2="19" y2="28" fill="#ffffff"/>
+<line class="st1" x1="13" y1="28" x2="14" y2="28" fill="#ffffff"/>
+<line class="st1" x1="23" y1="28" x2="24" y2="28" fill="#ffffff"/>
+<line class="st1" x1="29" y1="18" x2="29" y2="17" fill="#ffffff"/>
+<line class="st1" x1="8" y1="23" x2="8" y2="22" fill="#ffffff"/>
+<line class="st1" x1="29" y1="23" x2="29" y2="22" fill="#ffffff"/>
+<line class="st1" x1="28" y1="12" x2="29" y2="12" fill="#ffffff"/>
+<line class="st1" x1="29" y1="13" x2="29" y2="12" fill="#ffffff"/>
+<line class="st1" x1="9" y1="28" x2="8" y2="28" fill="#ffffff"/>
+<line class="st1" x1="8" y1="27" x2="8" y2="28" fill="#ffffff"/>
+<line class="st1" x1="29" y1="27" x2="29" y2="28" fill="#ffffff"/>
+<line class="st1" x1="28" y1="28" x2="29" y2="28" fill="#ffffff"/>
+<path class="st0" d="M8.9,16.4l9.7-9.7l0,0c-1.6-1.6-4.1-1.6-5.7,0l-6.9,6.9" fill="#ffffff"/>
+<rect x="-432" y="-360" class="st3" width="536" height="680" fill="#ffffff"/>
+</svg>
